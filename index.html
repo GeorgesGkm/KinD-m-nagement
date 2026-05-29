@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kin-Déménagement | Votre Yango du déménagement</title>
+    <link rel="stylesheet" href="index.css">
+    
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Kin<span>Déménagement</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="nav-item active">Accueil</a></li>
+                <li><a href="#services" class="nav-item">Nos Services</a></li>
+                <li><a href="#estimation" class="nav-item">Estimer un prix</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#estimation" class="btn-main">Commander un move</a>
+    </header>
+
+    <section id="accueil" class="hero-section">
+        <div class="hero-content">
+            <h1>Déménagez à Kinshasa <br>sans le moindre stress !</h1>
+            <p>Trouvez un véhicule adapté et des déménageurs professionnels en un clic. Simple, rapide et sécurisé.</p>
+            <div class="hero-buttons">
+                <a href="#estimation" class="btn-main">Commencer</a>
+                <a href="#services" class="btn-secondary">En savoir plus</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="truck-animation">
+                <i class="material-icons truck-icon">local_shipping</i>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <h2>Nos Services Professionnels</h2>
+        <p class="subtitle">Des formules sur mesure pour s'adapter au rythme de Kinshasa</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="material-icons">engineering</i></div>
+                <h3>Formule Standard</h3>
+                <p>Idéal pour les petits budgets. Nous mettons à disposition un chauffeur et un camion adapté. Le chargement est géré par vos soins.</p>
+            </div>
+            <div class="service-card highlight">
+                <div class="icon-box"><i class="material-icons">groups</i></div>
+                <h3>Formule Premium (Recommandée)</h3>
+                <p>Équipe complète de déménageurs (porteurs kinois qualifiés). Nous chargeons, transportons et déchargeons tout pour vous.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="material-icons">inventory_2</i></div>
+                <h3>Formule Full VIP</h3>
+                <p>Emballage complet de vos biens (écrans, vaisselle, meubles lourds), démontage, transport sécurisé et remontage dans la nouvelle maison.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="estimation" class="estimation-section">
+        <h2>Estimer un prix & Commander</h2>
+        <p class="subtitle">Entrez vos infos pour calculer le tarif de votre course instantanément</p>
+        
+        <form class="booking-form" id="moveForm">
+            <div class="form-group">
+                <label><i class="material-icons">explore</i> Départ (Commune)</label>
+                <select id="depart" required>
+                    <option value="">Sélectionnez la commune</option>
+                    <option value="gombe">Gombe</option>
+                    <option value="ngaliema">Ngaliema</option>
+                    <option value="limete">Limete</option>
+                    <option value="bandal">Bandalungwa</option>
+                    <option value="kasa-vubu">Kasa-Vubu</option>
+                    <option value="kitambo">Kintambo</option>
+                    <option value="masina">Masina / Ndjili</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label><i class="material-icons">room</i> Destination (Commune)</label>
+                <select id="destination" required>
+                    <option value="">Sélectionnez la commune</option>
+                    <option value="gombe">Gombe</option>
+                    <option value="ngaliema">Ngaliema</option>
+                    <option value="limete">Limete</option>
+                    <option value="bandal">Bandalungwa</option>
+                    <option value="kasa-vubu">Kasa-Vubu</option>
+                    <option value="kitambo">Kintambo</option>
+                    <option value="masina">Masina / Ndjili</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label><i class="material-icons">layers</i> Volume des biens</label>
+                <select id="volume" required>
+                    <option value="petit">Studio / Quelques meubles (Bâche)</option>
+                    <option value="moyen">Appartement 2-3 pièces (Canter)</option>
+                    <option value="grand">Grande maison / Villa (Grand Camion)</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Calculer le prix</button>
+        </form>
+
+        <div id="priceResult" class="price-card hidden">
+            <h3>Votre Estimation de Tarif</h3>
+            <div class="amount" id="computedPrice">0 FC</div>
+            <p>Le tarif inclut le véhicule, le carburant et le trajet direct.</p>
+            <button class="btn-main pulse" id="btnCommander">Confirmer et Commander maintenant</button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contactez notre équipe</h2>
+        <p class="subtitle">Une question ? Un besoin spécifique ? Écrivez-nous ou appelez-nous directement.</p>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="material-icons">phone</i>
+                    <div>
+                        <h4>Téléphone / WhatsApp</h4>
+                        <p>+243 812 345 678</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="material-icons">email</i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contact@kindemenagement.cd</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="material-icons">place</i>
+                    <div>
+                        <h4>Bureau</h4>
+                        <p>Boulevard du 30 Juin, Gombe, Kinshasa</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Votre nom complet" required>
+                <input type="email" placeholder="Votre adresse email" required>
+                <textarea rows="5" placeholder="Votre message (ex: détails sur les objets lourds...)" required></textarea>
+                <button type="submit" class="btn-submit">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="orderModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="radar-animation">
+                <div class="ring"></div>
+                <i class="material-icons" style="font-size: 35px; color: var(--primary-color); z-index: 2;">local_shipping</i>
+            </div>
+            <h3>Recherche d'un transporteur en cours...</h3>
+            <p>Nous recherchons le chauffeur le plus proche de votre quartier.</p>
+            <div class="order-details">
+                <p><strong>Trajet :</strong> <span id="summaryRoute">...</span></p>
+                <p><strong>Prix fixé :</strong> <span id="summaryPrice">...</span></p>
+            </div>
+            <button class="btn-secondary" id="btnCancelOrder">Annuler la recherche</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kin-Déménagement. Tous droits réservés. Conçu avec passion pour les Kinois.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
